@@ -1,1 +1,3 @@
-Welcome to the astar-distribution wiki!
+Navigation
+
+> [Welcome](https://github.com/akaRicane/astar-distribution/wiki/Welcome)
