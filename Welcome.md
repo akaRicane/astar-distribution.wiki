@@ -2,21 +2,22 @@
 
 This wiki aims to be the official documentation for ASTAR Software.
 
-
 ## **Compatibility**
 
-MacOS ✅ 
+MacOS ✅
 
-Windows: to check
+Windows: ✅
 
-Linux: to check
+Linux: not yet available
 
 ## **Installation**
 
 Download the following file from [download page](https://github.com/akaRicane/astar-distribution/releases/latest)
 
-MacOS: `astar-x.x.x.dmg`
+MacOS: `ASTAR-Beta-x.x.x.dmg`
 
-Windows:  not yet available
+> It is possible that MacOS won't let ASTAR to be launched. In this case, just use `option + right click, open` to open the application. This should occur only once.
+
+Windows: `ASTAR-Beta-x.x.x-setup.exe`
 
 Linux: not yet available
