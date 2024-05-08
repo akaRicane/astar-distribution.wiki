@@ -4,7 +4,7 @@ This wiki aims to be the official documentation for ASTAR Software.
 
 ## **Compatibility**
 
-MacOS ✅
+MacOS: ✅
 
 Windows: ✅
 
